@@ -13,3 +13,19 @@ After that, enter Networking > Virtual Switches, and create a new virtual switch
 
 Then go back to Port groups, then create a new port group with the new virtual switch.
 ![Screenshot 2024-09-04 101952](https://github.com/user-attachments/assets/0310151b-6497-4ac5-8d2d-e6478216134e)
+
+Deliverable 4:
+To install a VM, go to Virtual Machines, and Create/Register a VM
+
+Pick an ESXi Version, OS platform, and OS Group to install.
+
+Set up VMs as if they were on a physical device.
+
+
+Deliverable 5:
+Throughout this process, I encountered errors such as:
+1. a RAM error with my superbox, requiring me to switch
+2. A long wait time between VM installations
+
+In the future: ASK others about issues, they resolve faster if asking questions
+
