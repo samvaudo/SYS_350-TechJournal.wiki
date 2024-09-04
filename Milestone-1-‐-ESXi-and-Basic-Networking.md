@@ -21,11 +21,15 @@ Pick an ESXi Version, OS platform, and OS Group to install.
 
 Set up VMs as if they were on a physical device.
 
+With a pfsense and mgmt1 setup, it should have a result of this:
+![Screenshot 2024-09-04 114956](https://github.com/user-attachments/assets/1d5b8da0-b32f-4703-ba03-de21d88f9129)
 
 Deliverable 5:
 Throughout this process, I encountered errors such as:
 1. a RAM error with my superbox, requiring me to switch
 2. A long wait time between VM installations
+
+
 
 In the future: ASK others about issues, they resolve faster if asking questions
 
