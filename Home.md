@@ -1,1 +1,1 @@
-Welcome to the sys350-techjournal wiki!
+Welcome to the SYS_350-TechJournal wiki!
