@@ -21,6 +21,8 @@ Create A and PTR Records of:
 * SuperX (192.168.3.X)
 * vCenter (10.0.17.3)
 
+**Deliverable 1**
+![Screenshot 2024-09-11 124004](https://github.com/user-attachments/assets/4c00fbe6-c49d-4a9c-a7e3-e608c20e0214)
 
 **Installing VCenter**
 
