@@ -20,3 +20,23 @@ Create A and PTR Records of:
 * mgmt1 (10.0.17.100)
 * SuperX (192.168.3.X)
 * vCenter (10.0.17.3)
+
+
+**Installing VCenter**
+
+* GMT1 should have a search domain of name.local
+* Nslookup vcenter.name.local should resolve on MGMT
+* DNS records need to be established for vCenter and ESXi
+* Make sure ESXi is timesynced with ntp.org
+* Mount VCSA ISO on MGMT
+* Install with thin disk
+* Default vcenter domain/admin is administrator@vsphere.local
+* Update > stage & Update
+* Create a data center on vcenter called SYS350
+
+**SSO Integration**
+
+* Join VCenter to domain (Double check time)
+* Add name.local to SSO Provider (Administration > Single Sign On > Configuration), then enter domain creds
+* Add name.local admins to VCenter admin group (Watch for dropdowns)
+
