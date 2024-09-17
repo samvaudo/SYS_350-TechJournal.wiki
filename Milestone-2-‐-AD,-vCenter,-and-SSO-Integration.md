@@ -26,7 +26,7 @@ Create A and PTR Records of:
 
 **Installing VCenter**
 
-* GMT1 should have a search domain of name.local
+* MGMT1 should have a search domain of name.local
 * Nslookup vcenter.name.local should resolve on MGMT
 * DNS records need to be established for vCenter and ESXi
 * Make sure ESXi is timesynced with ntp.org
