@@ -35,6 +35,11 @@ Create A and PTR Records of:
 * Default vcenter domain/admin is administrator@vsphere.local
 * Update > stage & Update
 * Create a data center on vcenter called SYS350
+Deliverable 2:
+
+![2](https://github.com/user-attachments/assets/8c870feb-04d4-45fe-8d7b-98ba5fff9fb0)
+![2a](https://github.com/user-attachments/assets/4b51e692-dcf7-4ecb-af7a-101fc2ab588f)
+![2b](https://github.com/user-attachments/assets/42cd17dd-8280-4e51-b731-006eff0a1087)
 
 **SSO Integration**
 
