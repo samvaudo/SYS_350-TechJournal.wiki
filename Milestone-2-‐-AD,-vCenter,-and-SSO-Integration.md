@@ -51,3 +51,7 @@ Deliverable 2:
 Milestone 3:
 
 ![image](https://github.com/user-attachments/assets/4ea05e1f-fbfe-45bc-889f-4fb78fe6d037)
+
+Issues:
+
+The vCenter installation stage 2 has been stalling for 2 weeks at time of completion. The error continued to be a typo in the super IP on the domain controller.
