@@ -37,13 +37,16 @@ Create A and PTR Records of:
 * Create a data center on vcenter called SYS350
 Deliverable 2:
 
-![2](https://github.com/user-attachments/assets/8c870feb-04d4-45fe-8d7b-98ba5fff9fb0)
-![2a](https://github.com/user-attachments/assets/4b51e692-dcf7-4ecb-af7a-101fc2ab588f)
-![2b](https://github.com/user-attachments/assets/42cd17dd-8280-4e51-b731-006eff0a1087)
+![Screenshot 2024-10-02 093737](https://github.com/user-attachments/assets/ee9d5694-0ffb-4250-ac8e-7534af3e07a9)
+![Screenshot 2024-10-02 094019](https://github.com/user-attachments/assets/38b89a2a-958c-4912-a63f-51b36b725def)
+![Screenshot 2024-10-02 094103](https://github.com/user-attachments/assets/eb948a7c-21e3-4713-863b-baa7b912801f)
+
 
 **SSO Integration**
 
 * Join VCenter to domain (Double check time)
 * Add name.local to SSO Provider (Administration > Single Sign On > Configuration), then enter domain creds
 * Add name.local admins to VCenter admin group (Watch for dropdowns)
+
+Milestone 3:
 
