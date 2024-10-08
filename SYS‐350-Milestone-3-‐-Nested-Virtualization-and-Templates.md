@@ -1,4 +1,6 @@
-# Step 1: Nested Virtualization
+# Part 1: Nested Virtualization
+
+## Step 1: DNS Entries on DC
 
 Create DNS and PTR records for nested1 -> nested3 with 10.0.17.20,.30,and .40 respectively.
 
@@ -6,7 +8,7 @@ Deliverable 1:
 
 ![d1](https://github.com/user-attachments/assets/e295a843-4030-4b4f-b1bb-ba6db4e344ff)
 
-# Step 2: ESXi Start
+## Step 2: ESXi Start
 
 With in ESXi (Not vcenter), autostart in this order:
 
@@ -15,7 +17,7 @@ With in ESXi (Not vcenter), autostart in this order:
 * AD (DC)
 * vCenter
 
-# Step 3: ESXi Virtual Appliances
+## Step 3: ESXi Virtual Appliances
 
 Install a nested ESXi OVA file and unzip it.
 
@@ -24,6 +26,24 @@ Go to your ESXI host on vcenter > right click > new OVF template > select instal
 For networking, set up nested1 with the same IPs as in step 1. 
 
 Repeat for nested2 and nested3
+
+On ESXi: Networking > Internal > Edit > Security > Override Promiscuous mode and Forged Transmits
+
+Deliverable 2: (nested 3 is simmply being set up)
+
+![d2](https://github.com/user-attachments/assets/11fb2453-907f-48c7-a1e6-2c397e4d3760)
+
+# Part 2: Templates
+
+## Step 1: Configure DHCP
+
+Log into pfsense and enable DHCP server feature
+
+Input Gateway and domain name as normal
+
+## Step 2: New Templating VM
+
+
 
 
 
