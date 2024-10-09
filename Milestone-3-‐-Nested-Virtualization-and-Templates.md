@@ -53,7 +53,5 @@ Then, through vCenter, create Ubuntu-01-name using "Clone from template" option.
 
 Deliverable 3:
 
-![Screenshot 2024-10-09 112816](https://github.com/user-attachments/assets/a30d585b-8010-49b5-926d-c2ebaf96a688)
-
 
 
