@@ -43,7 +43,9 @@ Input Gateway and domain name as normal
 
 ## Step 2: New Templating VM
 
+Download Ubuntu ISO
 
+Install a new template VM and install as normal. Set default user/pass combo.
 
 
 
