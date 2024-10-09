@@ -57,6 +57,7 @@ Deliverable 3:
 Do a similar process with Rocky 8:
 
 Deliverable 4: 
+![Screenshot 2024-10-09 150923](https://github.com/user-attachments/assets/374e1a53-2518-4050-bdf7-d7fd30c8cd23)
 
 
 
