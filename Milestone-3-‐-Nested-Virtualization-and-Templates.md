@@ -52,6 +52,11 @@ Through vCenter, convert the VM into a template by Shortcuts > VM Customization 
 Then, through vCenter, create Ubuntu-01-name using "Clone from template" option. Then, with all other settings on default, set "Customize this VM" and enter the specification when asked. This process of cloning should take a while, but after that, you should have this on the tasks menu:
 
 Deliverable 3:
+![Screenshot 2024-10-09 122813](https://github.com/user-attachments/assets/71f98ad5-2f6d-4f39-96d2-9009c2e49695)
+
+Do a similar process with Rocky 8:
+
+Deliverable 4: 
 
 
 
