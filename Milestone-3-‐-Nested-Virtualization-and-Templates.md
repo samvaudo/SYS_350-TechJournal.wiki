@@ -47,5 +47,10 @@ Download Ubuntu ISO
 
 Install a new template VM and install as normal. Set default user/pass combo.
 
+Through vCenter, convert the VM into a template by Shortcuts > VM Customization Specifications
+
+Then, through vCenter, create Ubuntu-01-name using "Clone from template" option. Then, with all other settings on default, set "Customize this VM" and enter the specification when asked. This process of cloning should take a while, but after that, you should have this on the tasks menu:
+
+Deliverable 3:
 
 
