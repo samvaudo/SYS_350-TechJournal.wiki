@@ -24,3 +24,5 @@ Reflection:
 
 Essentially, I needed to simply find vcenter.name.local/mob and that is where most of the time was spent.
 
+Video:
+[Here's the link](https://github.com/samvaudo/SYS_350-TechJournal/blob/main/Milestone%204/milestone-4-video_rV3JCK5v.mp4)
