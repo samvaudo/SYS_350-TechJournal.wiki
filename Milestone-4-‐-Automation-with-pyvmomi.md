@@ -20,4 +20,7 @@ To get an itterable VM list:
 
     si.content.viewManager.createContainerView(si.content.rootFolder [vim.VirtualMachine], True).view
 
+Reflection:
+
+Essentially, I needed to simply find vcenter.name.local/mob and that is where most of the time was spent.
 
