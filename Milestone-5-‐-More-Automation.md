@@ -3,5 +3,6 @@ Features Done:
 * PowerOff
 * TakeSnapshot
 * RestoreVM
-* 
+* ConfigureCPU/Ram
+* CloneVM
 * DeleteVM
