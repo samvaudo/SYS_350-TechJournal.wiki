@@ -1,1 +1,7 @@
-1
+Features Done:
+* PowerOn
+* PowerOff
+* TakeSnapshot
+* RestoreVM
+* 
+* 
