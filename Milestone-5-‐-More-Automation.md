@@ -4,4 +4,4 @@ Features Done:
 * TakeSnapshot
 * RestoreVM
 * 
-* 
+* DeleteVM
