@@ -1,3 +1,14 @@
+How to create an NFS datastore:
+* Right click a folder > 
+* New Datastore > 
+* NFS 4.1 > 
+* Enter IP and folder location to mount
+
+How to apply permissions to Folders & Objects:
+* Right click >
+* Add permissions >
+* Enter the Group/user to be affected and the Role to be added. 
+
 Deliverable 1:
 
 ![1](https://github.com/user-attachments/assets/65c30e59-df29-471d-9298-7ceeafb703d9)
@@ -24,3 +35,6 @@ Deliverable 6:
 
 ![6](https://github.com/user-attachments/assets/2f68231a-2437-4778-a1da-dfabab54a735)
 
+Reflection:
+
+The initial few commands were confusing, simply since vcenter was constantly turing on and off the connections to the systems. Other than that, most of commands were very self explanitory.
