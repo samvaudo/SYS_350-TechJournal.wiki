@@ -7,5 +7,5 @@ Welcome to the SYS_350-TechJournal wiki!
 - [Milestone 5 ‐ More Automation]()
 - [Milestone 6 ‐ Storage and Roles]()
 - [Milestone 7: VMWare Review Skills Recap]()
-- [Milestone 8]()
+- [Milestone 8 ‐ Openstack Deploy]()
 - [Milestone 9]()
