@@ -38,7 +38,7 @@ Install an Ubuntu Variant, with a minimal install.
 
 4. In Openstack:
 
-    1. Compute-Images > CirrOS OS
+    1. Compute > Images > CirrOS OS
     2. Launch an Openstack Instance for the OS with `microstack launch cirros --name test`
     3. Should provide instructions to access via SSH
 
