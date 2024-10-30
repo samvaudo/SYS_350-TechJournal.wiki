@@ -4,7 +4,7 @@ Welcome to the SYS_350-TechJournal wiki!
 - [Milestone 2 ‐ AD, vCenter, and SSO Integration]()
 - [Milestone 3 ‐ Nested Virtualization and Templates]()
 - [Milestone 4 ‐ Automation with pyvmomi]()
-- [Milestone 5]()
+- [Milestone 5 ‐ More Automation]()
 - [Milestone 6]()
 - [Milestone 7]()
 - [Milestone 8]()
