@@ -10,5 +10,8 @@ Command to install CRD:
 - `cd Downloads`
 - `sudo dpkg --install chrome-remote-desktop_current_amd64.deb`
 - `sudo apt install --assume-yes --fix-broken`
+- Copy 'DISPLAY' Command from CRD
+-  Enter PIN and sudo password
+DONE! 
 
 How to install OpenStack:
