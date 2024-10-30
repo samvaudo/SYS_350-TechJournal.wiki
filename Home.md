@@ -1,4 +1,11 @@
 Welcome to the SYS_350-TechJournal wiki!
 
-Module 1:
-- 
+- [Milestone 1]()
+- [Milestone 2]()
+- [Milestone 3]()
+- [Milestone 4]()
+- [Milestone 5]()
+- [Milestone 6]()
+- [Milestone 7]()
+- [Milestone 8]()
+- [Milestone 9]()
