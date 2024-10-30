@@ -1,6 +1,6 @@
 Welcome to the SYS_350-TechJournal wiki!
 
-- [Milestone 1 ‐ ESXi and Basic Networking()
+- [Milestone 1 ‐ ESXi and Basic Networking]()
 - [Milestone 2]()
 - [Milestone 3]()
 - [Milestone 4]()
