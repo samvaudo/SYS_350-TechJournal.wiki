@@ -2,7 +2,7 @@ Welcome to the SYS_350-TechJournal wiki!
 
 - [Milestone 1 ‐ ESXi and Basic Networking]()
 - [Milestone 2 ‐ AD, vCenter, and SSO Integration]()
-- [Milestone 3]()
+- [Milestone 3 ‐ Nested Virtualization and Templates]()
 - [Milestone 4]()
 - [Milestone 5]()
 - [Milestone 6]()
