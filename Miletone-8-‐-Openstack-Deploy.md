@@ -12,6 +12,7 @@ Command to install CRD:
 - `sudo apt install --assume-yes --fix-broken`
 - Copy 'DISPLAY' Command from CRD
 -  Enter PIN and sudo password
+
 DONE! 
 
 How to install OpenStack:
