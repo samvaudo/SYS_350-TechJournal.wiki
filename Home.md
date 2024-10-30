@@ -7,5 +7,5 @@ Welcome to the SYS_350-TechJournal wiki!
 - [Milestone 5 ‐ More Automation](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-5-%E2%80%90-More-Automation)
 - [Milestone 6 ‐ Storage and Roles](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-6-%E2%80%90-Storage-and-Roles)
 - [Milestone 7: VMWare Review Skills Recap](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-7:-VMWare-Review---Skills-Recap)
-- [Milestone 8 ‐ Openstack Deploy]()
+- [Milestone 8 ‐ Openstack Deploy](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-8-%E2%80%90-Openstack-Deploy)
 - [Milestone 9 ‐ OpenStack Tutorials]()
