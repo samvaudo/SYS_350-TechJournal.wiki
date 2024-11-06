@@ -148,5 +148,67 @@ Run the following commands
 
 `microstack.openstack role add --domain newdomain --user-domain newdomain --user admin admin`
 
-![2](https://github.com/user-attachments/assets/c2fa7e0c-6a16-420b-aec7-2f8a8ac75598)
+![Screenshot 2024-11-06 115313](https://github.com/user-attachments/assets/fdcdae94-feff-4cf6-a5c7-11cbe9e83f68)
+
+### Log in to new domain
+
+Log out > Enter credentials
+- Domain: newdomain
+- Username: admin
+- Password: admin
+
+Theres no projects in this domain, so ignore error messages. You should get a screen like this
+
+![Screenshot 2024-11-06 115510](https://github.com/user-attachments/assets/a53318d5-3ec0-400b-849f-39870fa7e6f2)
+
+## Manage Roles
+
+`microstack.openstack role create newmember`
+
+`microstack.openstack role list`
+
+![1](https://github.com/user-attachments/assets/2b75944d-4132-4989-b51d-2c5ae0b55fd9)
+
+## Manage Projects
+
+### Via CMD
+
+`microstack.openstack project create --domain newdomain newproject`
+
+`microstack.openstack project list --domain newdomain`
+
+![1](https://github.com/user-attachments/assets/c9a0ba92-3c06-4a79-9c00-513eab0d9b20)
+
+### Via Dashboard
+
+Identity > Projects > Create Project
+
+![1](https://github.com/user-attachments/assets/b09dfafb-2ecb-4ad9-9781-610aa9839f4a)
+
+## Manage users and groups
+
+### Users
+
+Via CMD
+
+`microstack.openstack user create --domain newdomain --password newpass newuser` (DONT USE newpass for a REAL USER)
+
+`microstack.openstack user list --domain newdomain`
+
+Via Dashboard
+
+Identity > Users > Create User 
+
+### Groups
+
+Via CMD
+
+`microstack.openstack group create --domain newdomain newgroup`
+
+`microstack.openstack group list --domain newdomain`
+
+Via Dashboard
+
+Identity > Groups > Create Group
+
 
