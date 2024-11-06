@@ -216,3 +216,8 @@ Identity > Users > Create User
 Identity > Groups > Magage Members
 
 ![ss](https://github.com/user-attachments/assets/9c3464ef-d5c8-4f79-b333-cbf25b70eee8)
+
+Then Add Users
+
+![ss](https://github.com/user-attachments/assets/d78bea22-2339-4928-a9f3-4791ffa4d95a)
+
