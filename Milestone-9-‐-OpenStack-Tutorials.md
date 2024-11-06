@@ -39,17 +39,19 @@ Admin in top right > Theme > Default or Ubuntu
 
 ![ss](https://github.com/user-attachments/assets/493e7b3b-b685-4a72-801d-0f9eadd41863)
 
-## Change Admin Password:
+## Make a new admin account:
 
-Admin in top right > Settings > Change Password > Enter password and new password
+Identity > Create User 
 
-This should sign you out, re enter the new password at this time.
+Enter the following:
+- Username
+- Password 
+- Primary Project (intended project)
+- Role (admin)
 
-![ss1](https://github.com/user-attachments/assets/b83d3720-9a2b-43d8-8a93-7fe25c3a52fb)
+![1](https://github.com/user-attachments/assets/f7ae26a8-f2c3-4e29-8f03-c5229347788f)
 
-![ss2](https://github.com/user-attachments/assets/45409fb1-a76e-48a6-87c0-62e8fe955d68)
-
-![ss3](https://github.com/user-attachments/assets/c6838c46-0cd3-4498-afc3-907af9c134db)
+![2](https://github.com/user-attachments/assets/83bc7a56-459f-4fe8-b819-ef0ee557b169)
 
 ## Navigate Project Menu:
 
@@ -76,7 +78,7 @@ There's 4 tabs to the Admin Menu:
 
 ![ss](https://github.com/user-attachments/assets/612e25b5-9c8f-43ad-932e-e7f329b56e01)
 
-Identity Menu:
+## Identity Menu:
 
 - Domains: provides access to domains.
 - Projects: provides access to project accounts.
@@ -86,4 +88,18 @@ Identity Menu:
 - Application Credentials: provides access to application credentials.
 
 ![Screenshot 2024-11-06 093300](https://github.com/user-attachments/assets/dd05747e-0e6a-4db8-8605-fba1dcc09b64)
+
+# Tutorial 5
+
+## Manage images
+
+Upload image to Openstack via Glance
+
+`microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu focal`
+
+
+
+## Manage flavors
+
+
 
