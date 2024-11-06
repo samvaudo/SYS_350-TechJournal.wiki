@@ -74,6 +74,16 @@ There's 4 tabs to the Admin Menu:
 - Network: provides access to global network resources, such as RBAC policies.
 - System: provides access to various system information.
 
-
 ![ss](https://github.com/user-attachments/assets/612e25b5-9c8f-43ad-932e-e7f329b56e01)
+
+Identity Menu:
+
+- Domains: provides access to domains.
+- Projects: provides access to project accounts.
+- Users: provides access to user accounts.
+- Groups: provides access to user groups.
+- Roles: provides access to user roles.
+- Application Credentials: provides access to application credentials.
+
+![Screenshot 2024-11-06 093300](https://github.com/user-attachments/assets/dd05747e-0e6a-4db8-8605-fba1dcc09b64)
 
