@@ -39,7 +39,7 @@ Admin in top right > Theme > Default or Ubuntu
 
 ![ss](https://github.com/user-attachments/assets/493e7b3b-b685-4a72-801d-0f9eadd41863)
 
-Change Admin Password
+## Change Admin Password:
 
 Admin in top right > Settings > Change Password > Enter password and new password
 
@@ -51,7 +51,7 @@ This should sign you out, re enter the new password at this time.
 
 ![ss3](https://github.com/user-attachments/assets/c6838c46-0cd3-4498-afc3-907af9c134db)
 
-Navigate Project Menu:
+## Navigate Project Menu:
 
 On the top left > Admin > click the correct project (It is just one at this point, but multiple may show)
 
@@ -65,5 +65,15 @@ Project tab has 3 options:
 
 ![ss2](https://github.com/user-attachments/assets/9758f5d0-124d-4e2e-9fa9-c9d4dc5f89a7)
 
+## Navigate Admin Menu
 
+There's 4 tabs to the Admin Menu:
+
+- Overview: displays usage metrics across all projects.
+- Compute: provides access to global compute resources, such as hypervisors.
+- Network: provides access to global network resources, such as RBAC policies.
+- System: provides access to various system information.
+
+
+![ss](https://github.com/user-attachments/assets/612e25b5-9c8f-43ad-932e-e7f329b56e01)
 
