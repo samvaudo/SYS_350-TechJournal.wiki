@@ -16,6 +16,7 @@
 
 `microstack.openstack image list`
 
+
 ![Screenshot 2024-11-06 091014](https://github.com/user-attachments/assets/ab0c4827-35a7-4186-8d33-eedb4a10a6f6)
 
 ## Neutron Service:
@@ -28,4 +29,4 @@
 
 `microstack.openstack hypervisor list`
 
-
+![Screenshot 2024-11-06 091119](https://github.com/user-attachments/assets/df3e5bd3-22ef-4d34-8c82-c9d4e3659edc)
