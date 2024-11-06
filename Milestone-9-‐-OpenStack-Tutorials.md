@@ -135,33 +135,31 @@ Admin > Compute > Flavors > Create Flavor
 
 ## Manage Domains
 
-### Create _default2_
+### Create newdomain
 
 Run the following commands
 
-`microstack.openstack domain create --description "Default2" default2`
-
-![ss1](https://github.com/user-attachments/assets/abbf8d42-16b0-4f48-8f27-67588fef841a)
+`microstack.openstack domain create --description "NewDomain" newdomain`
 
 `microstack.openstack domain list`
 
-![ss2](https://github.com/user-attachments/assets/db7a2576-51e2-4a62-ab3e-8e50f1a21911)
+![1](https://github.com/user-attachments/assets/2454e86c-9ef9-4770-b9f5-0efe5cc19299)
 
-`microstack.openstack user create --domain default2 --password admin admin`
+`microstack.openstack user create --domain newdomain --password admin admin`
 
-![ss3](https://github.com/user-attachments/assets/24848e53-6298-475f-8f1d-490fce471668)
+`microstack.openstack role add --domain newdomain --user-domain newdomain --user admin admin`
 
-`microstack.openstack role add --domain default2 --user-domain default2 --user admin admin`
+![2](https://github.com/user-attachments/assets/c2fa7e0c-6a16-420b-aec7-2f8a8ac75598)
 
 ## Manage roles
 
 ### Create a role called member
 
-`microstack.openstack role create _member_`
+`microstack.openstack role create newmember`
 
 `microstack.openstack role list`
 
-![Screenshot 2024-11-06 102553](https://github.com/user-attachments/assets/fba60a73-d204-4031-9c51-271e013dfc61)
+![2](https://github.com/user-attachments/assets/e0f71261-9b32-4292-935a-e48d5a23bb64)
 
 ## Manage projects
 
@@ -212,5 +210,5 @@ Identity > Users > Create User
 
 `microstack.openstack group add user --group-domain default --user-domain default newgroup newuser`
 
-`microstack.openstack role add --project newproject --project-domain default --group newgroup --group-domain default _member_`
+`microstack.openstack role add --project newproject --project-domain default --group newgroup --group-domain default member`
 
