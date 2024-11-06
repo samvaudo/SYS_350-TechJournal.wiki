@@ -127,4 +127,6 @@ Then view flavors
 
 Admin > Compute > Flavors > Create Flavor
 
+![ss](https://github.com/user-attachments/assets/c0613493-096a-4ba1-b2cc-aed968981bfc)
 
+# Tutorial 6: Identities
