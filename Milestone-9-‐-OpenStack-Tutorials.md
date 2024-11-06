@@ -195,9 +195,13 @@ Via CMD
 
 `microstack.openstack user list --domain newdomain`
 
+![image](https://github.com/user-attachments/assets/521ed1fb-5517-4b4d-8eb0-bc3c53bae6eb)
+
 Via Dashboard
 
 Identity > Users > Create User 
+
+![image](https://github.com/user-attachments/assets/686853dc-619e-4068-b608-bee93611b09c)
 
 ### Groups
 
@@ -207,8 +211,146 @@ Via CMD
 
 `microstack.openstack group list --domain newdomain`
 
+![image](https://github.com/user-attachments/assets/ecc361cf-fa6d-4c47-a258-b9b6bb0e1963)
+
 Via Dashboard
 
 Identity > Groups > Create Group
 
+![image](https://github.com/user-attachments/assets/b632b872-aa1f-4fff-a9fe-b37f5a77bc6d)
+
+## Manage membership and assignments
+
+### Via CMD
+
+`microstack.openstack group add user --group-domain newdomain --user-domain newdomain newgroup newuser`
+
+`microstack.openstack role add --project newproject --project-domain newdomain --group newgroup --group-domain newdomain newmember`
+
+### Via dashboard
+
+Identity > Groups > Manage Members
+
+![image](https://github.com/user-attachments/assets/f83b8a69-4b04-49a9-b94c-ba561b4e8e50)
+
+Then Add Users
+
+![image](https://github.com/user-attachments/assets/95bd95f5-889a-422e-96b1-c29de7d6f0cf)
+
+
+Identity > Projects > Manage Members
+
+![image](https://github.com/user-attachments/assets/157dafe4-455a-4a04-8340-930b29d11295)
+
+## Finish setup of admin user
+
+`microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain newdomain newmember`
+`microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain newdomain admin`
+
+You should have access to projects
+
+![image](https://github.com/user-attachments/assets/0640e656-1fbf-4762-bb2e-2f5a4328e954)
+
+# Tutorial 7
+
+## Switch to newuser
+
+- Domain: newdomain
+- Username: newuser
+- Password: newpass
+
+## Manage Global Resources
+
+`microstack.openstack image list`
+
+![image](https://github.com/user-attachments/assets/467b773c-6c70-47da-8cf4-6bafe2388363)
+
+## Manage tenant resources
+
+### Via CMD
+
+`microstack.openstack keypair create --private-key ./newkeypair.pem newkeypair`
+
+`microstack.openstack keypair list`
+
+![image](https://github.com/user-attachments/assets/6d64f141-a1ad-4ccc-9b06-8f91c6193e44)
+
+### Via dashboard
+
+ Project > Compute > Key Pairs > Create Key Pair
+
+![image](https://github.com/user-attachments/assets/dfe1ab81-ece3-4608-b47e-dc809dc8cfbc)
+
+# Tutorial 8
+
+## Network Topology
+
+Project > Network > Network Topology
+
+![image](https://github.com/user-attachments/assets/f8087bdf-2577-45dd-a1f2-d9a66f3d694d)
+
+## Manage Networks
+
+### Via CMD
+
+`microstack.openstack network create newnetwork`
+
+`microstack.openstack network list`
+
+![image](https://github.com/user-attachments/assets/2e8a35e2-30e7-4e86-b1fb-18078ba8fabc)
+
+'microstack.openstack subnet create --network newnetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 newsubnet
+
+`microstack.openstack subnet list`
+
+![image](https://github.com/user-attachments/assets/053e99c4-f619-4788-a13d-8e53f12171e4)
+
+### Via Dashboard
+
+Project > Network > Networks > Create Network
+
+![image](https://github.com/user-attachments/assets/989f9238-ebf3-47c7-b4dd-034714e3b7c0)
+
+## Routers
+
+### Via CMD
+
+`microstack.openstack router create myrouter`
+
+`microstack.openstack router list`
+
+![image](https://github.com/user-attachments/assets/f1245333-8306-491d-979b-834c6c23bd68)
+
+`microstack.openstack router set --external-gateway external-network myrouter`
+
+`microstack.openstack router add subnet myrouter newsubnet`
+
+
+### Via Dashboard
+
+Project > Network > Routers > Create Router
+
+![image](https://github.com/user-attachments/assets/88ad4259-a6c7-4aba-96fa-988751258d61)
+
+
+## Floating IPs
+
+`microstack.openstack floating ip create external-network`
+`microstack.openstack floating ip list`
+
+![image](https://github.com/user-attachments/assets/54b4c093-41df-4195-85dd-898e531f55b4)
+
+## Security groups
+
+`microstack.openstack security group create mysecuritygroup`
+
+`microstack.openstack security group list`
+
+![image](https://github.com/user-attachments/assets/96226f87-9034-4252-bfb1-33f312f7e26d)
+
+`microstack.openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup`
+
+`microstack.openstack security group rule list mysecuritygroup`
+
+![image](https://github.com/user-attachments/assets/b6395f9b-8150-4685-824b-971c5b50b5ad)
 
