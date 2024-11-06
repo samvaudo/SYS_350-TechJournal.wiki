@@ -1,45 +1,47 @@
-# Tutorial 3: 
+Based on [https://ubuntu.com/openstack/tutorials](https://ubuntu.com/openstack/tutorials)
 
-## List OpenStack Services:
+# Tutorial 3: Services 
+
+## List OpenStack Services
 
 ` microstack.openstack catalog list`
 
 ![Screenshot 2024-11-06 090935](https://github.com/user-attachments/assets/c7ae9f44-cbf3-4101-888b-c6258e96e0df)
 
-## Keystone Service:
+## Keystone Service
 
 `microstack.openstack user list`
 
 ![Screenshot 2024-11-06 090956](https://github.com/user-attachments/assets/b394d3ee-9275-4669-95e3-3e66a4148120)
 
-## Glance Service:
+## Glance Service
 
 `microstack.openstack image list`
 
 
 ![Screenshot 2024-11-06 091014](https://github.com/user-attachments/assets/ab0c4827-35a7-4186-8d33-eedb4a10a6f6)
 
-## Neutron Service:
+## Neutron Service
 
 `microstack.openstack network list`
 
 ![Screenshot 2024-11-06 091049](https://github.com/user-attachments/assets/84e555aa-7046-4354-8198-f9cae2066c79)
 
-## Nova Service:
+## Nova Service
 
 `microstack.openstack hypervisor list`
 
 ![Screenshot 2024-11-06 091119](https://github.com/user-attachments/assets/df3e5bd3-22ef-4d34-8c82-c9d4e3659edc)
 
-# Tutorial 4:
+# Tutorial 4: Dashboard
 
-## Edit the Theme:
+## Edit the Theme
 
 Admin in top right > Theme > Default or Ubuntu
 
 ![ss](https://github.com/user-attachments/assets/493e7b3b-b685-4a72-801d-0f9eadd41863)
 
-## Make a new admin account:
+## Make a new admin account
 
 Identity > Create User 
 
@@ -53,7 +55,7 @@ Enter the following:
 
 ![2](https://github.com/user-attachments/assets/83bc7a56-459f-4fe8-b819-ef0ee557b169)
 
-## Navigate Project Menu:
+## Navigate Project Menu
 
 On the top left > Admin > click the correct project (It is just one at this point, but multiple may show)
 
@@ -78,7 +80,7 @@ There's 4 tabs to the Admin Menu:
 
 ![ss](https://github.com/user-attachments/assets/612e25b5-9c8f-43ad-932e-e7f329b56e01)
 
-## Identity Menu:
+## Identity Menu
 
 - Domains: provides access to domains.
 - Projects: provides access to project accounts.
@@ -89,7 +91,7 @@ There's 4 tabs to the Admin Menu:
 
 ![Screenshot 2024-11-06 093300](https://github.com/user-attachments/assets/dd05747e-0e6a-4db8-8605-fba1dcc09b64)
 
-# Tutorial 5
+# Tutorial 5: Templates
 
 ## Manage images
 
@@ -130,3 +132,26 @@ Admin > Compute > Flavors > Create Flavor
 ![ss](https://github.com/user-attachments/assets/c0613493-096a-4ba1-b2cc-aed968981bfc)
 
 # Tutorial 6: Identities
+
+## Manage Domains
+
+
+### Create _mydomain_ 
+
+Run the following commands
+
+`microstack.openstack domain create --description "Default2" default2`
+
+`microstack.openstack domain list`
+
+`microstack.openstack user create --domain mydomain --password admin admin`
+
+`microstack.openstack role add --domain mydomain --user-domain mydomain --user admin admin`
+
+### Access the dashboard
+
+
+
+
+
+
