@@ -135,23 +135,82 @@ Admin > Compute > Flavors > Create Flavor
 
 ## Manage Domains
 
-
-### Create _mydomain_ 
+### Create _default2_
 
 Run the following commands
 
 `microstack.openstack domain create --description "Default2" default2`
 
+![ss1](https://github.com/user-attachments/assets/abbf8d42-16b0-4f48-8f27-67588fef841a)
+
 `microstack.openstack domain list`
 
-`microstack.openstack user create --domain mydomain --password admin admin`
+![ss2](https://github.com/user-attachments/assets/db7a2576-51e2-4a62-ab3e-8e50f1a21911)
 
-`microstack.openstack role add --domain mydomain --user-domain mydomain --user admin admin`
+`microstack.openstack user create --domain default2 --password admin admin`
 
-### Access the dashboard
+![ss3](https://github.com/user-attachments/assets/24848e53-6298-475f-8f1d-490fce471668)
+
+`microstack.openstack role add --domain default2 --user-domain default2 --user admin admin`
+
+## Manage roles
+
+### Create a role called member
+
+`microstack.openstack role create _member_`
+
+`microstack.openstack role list`
+
+![Screenshot 2024-11-06 102553](https://github.com/user-attachments/assets/fba60a73-d204-4031-9c51-271e013dfc61)
+
+## Manage projects
+
+### Via CMD
+
+`microstack.openstack project create --domain default newproject`
+
+`microstack.openstack project list --domain default`
+
+![ss1](https://github.com/user-attachments/assets/ed0aa583-9550-4206-b53b-74ce2895c6aa)
 
 
+### Via Dashboard
 
+Identity > Projects > Create projects
 
+![ss2](https://github.com/user-attachments/assets/f22ad50f-989c-4c59-a8c6-6c3e0f2eaa4d)
 
+## Manage users and groups
+
+### Users
+
+`microstack.openstack user create --domain default --password password newuser` (DONT USE 'password' for a real user, set a real password)
+
+`microstack.openstack user list --domain default`
+
+![sss](https://github.com/user-attachments/assets/6b8ed420-6005-433b-9b45-92bf098327b2)
+
+### Groups
+
+### Via CMD
+
+`microstack.openstack group create --domain default newgroup`
+
+`microstack.openstack group list --domain default`
+
+![ss](https://github.com/user-attachments/assets/c78c9605-d55b-429e-879d-2648e1dad219)
+
+### Via dashboard
+
+Identity > Users > Create User
+
+![ss1](https://github.com/user-attachments/assets/d46dd530-59f4-4a4a-8f9b-18f7febdca11)
+
+## Manage membership and assignments
+
+### Via CMD
+
+`microstack.openstack group add user --group-domain default --user-domain default newgroup newuser`
+
+`microstack.openstack role add --project newproject --project-domain default --group newgroup --group-domain default _member_`
 
