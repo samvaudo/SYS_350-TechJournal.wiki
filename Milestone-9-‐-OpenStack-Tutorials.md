@@ -33,3 +33,37 @@
 
 # Tutorial 4:
 
+## Edit the Theme:
+
+Admin in top right > Theme > Default or Ubuntu
+
+![ss](https://github.com/user-attachments/assets/493e7b3b-b685-4a72-801d-0f9eadd41863)
+
+Change Admin Password
+
+Admin in top right > Settings > Change Password > Enter password and new password
+
+This should sign you out, re enter the new password at this time.
+
+![ss1](https://github.com/user-attachments/assets/b83d3720-9a2b-43d8-8a93-7fe25c3a52fb)
+
+![ss2](https://github.com/user-attachments/assets/45409fb1-a76e-48a6-87c0-62e8fe955d68)
+
+![ss3](https://github.com/user-attachments/assets/c6838c46-0cd3-4498-afc3-907af9c134db)
+
+Navigate Project Menu:
+
+On the top left > Admin > click the correct project (It is just one at this point, but multiple may show)
+
+![ss1](https://github.com/user-attachments/assets/1c687f7e-9069-4bf4-830a-028d04a038c3)
+
+Project tab has 3 options:
+
+- API access: API endpoints for the project
+- Compute: Storage and resources usage for the project
+- Networks: Shows all network systems on the project
+
+![ss2](https://github.com/user-attachments/assets/9758f5d0-124d-4e2e-9fa9-c9d4dc5f89a7)
+
+
+
