@@ -93,7 +93,7 @@ There's 4 tabs to the Admin Menu:
 
 ## Manage images
 
-Upload image to Openstack via Glance
+### Via CMD (Glance)
 
 `microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu focal`
 
@@ -103,13 +103,15 @@ Then, run the following command:
 
 ![1](https://github.com/user-attachments/assets/0e1186aa-52bd-4e1d-950f-958795c27177)
 
-Through openstack, Admin > Compute > Images > Create Image
+### Through dashboard
+
+Admin > Compute > Images > Create Image
 
 ![Screenshot 2024-11-06 095050](https://github.com/user-attachments/assets/ac524d5b-639e-45bd-b1d6-dc3b72536c3a)
 
 ## Manage flavors
 
-To create a flavor via CMD
+### Via CMD
 
 `microstack.openstack flavor create --ram 1024 --disk 10 --vcpus 1 myflavor`
 
@@ -121,8 +123,8 @@ Then view flavors
 
 ![ss2](https://github.com/user-attachments/assets/5c835509-79e0-4f37-ab00-3356c743f219)
 
-Via dashboard:
+### Via dashboard
 
-
+Admin > Compute > Flavors > Create Flavor
 
 
