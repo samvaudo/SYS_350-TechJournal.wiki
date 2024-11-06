@@ -18,7 +18,6 @@ Based on [https://ubuntu.com/openstack/tutorials](https://ubuntu.com/openstack/t
 
 `microstack.openstack image list`
 
-
 ![Screenshot 2024-11-06 091014](https://github.com/user-attachments/assets/ab0c4827-35a7-4186-8d33-eedb4a10a6f6)
 
 ## Neutron Service
@@ -210,5 +209,10 @@ Identity > Users > Create User
 
 `microstack.openstack group add user --group-domain default --user-domain default newgroup newuser`
 
-`microstack.openstack role add --project newproject --project-domain default --group newgroup --group-domain default member`
+`microstack.openstack role add --project newproject --project-domain default --group newgroup --group-domain default newmember `
 
+### Via Dashboard
+
+Identity > Groups > Magage Members
+
+![ss](https://github.com/user-attachments/assets/9c3464ef-d5c8-4f79-b333-cbf25b70eee8)
