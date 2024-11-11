@@ -142,15 +142,13 @@ Run the following commands
 
 `microstack.openstack domain list`
 
-![image](https://github.com/user-attachments/assets/71f1c5da-4b8a-4721-b151-9216fa3ca0d0)
-
-![image](https://github.com/user-attachments/assets/95952a21-61ad-4bd4-a369-a409307b81c8)
+![image](https://github.com/user-attachments/assets/5ec80e6f-7813-4a91-8ed8-a33f043e0133)
 
 `microstack.openstack user create --domain mydomain --password admin admin`
 
 `microstack.openstack role add --domain mydomain --user-domain mydomain --user admin admin`
 
-![Screenshot 2024-11-06 115313](https://github.com/user-attachments/assets/fdcdae94-feff-4cf6-a5c7-11cbe9e83f68)
+![image](https://github.com/user-attachments/assets/76033e9b-4a94-4c59-9904-8df8fbfcb218)
 
 ### Log in to new domain
 
@@ -159,9 +157,11 @@ Log out > Enter credentials
 - Username: admin
 - Password: admin
 
+![image](https://github.com/user-attachments/assets/a468c586-7903-428c-9301-d920e21be562)
+
 Theres no projects in this domain, so ignore error messages. You should get a screen like this
 
-![Screenshot 2024-11-06 115510](https://github.com/user-attachments/assets/a53318d5-3ec0-400b-849f-39870fa7e6f2)
+![image](https://github.com/user-attachments/assets/f2008295-fa9b-4b84-82dd-f45567b5e1f2)
 
 ## Manage Roles
 
@@ -169,7 +169,7 @@ Theres no projects in this domain, so ignore error messages. You should get a sc
 
 `microstack.openstack role list`
 
-![1](https://github.com/user-attachments/assets/2b75944d-4132-4989-b51d-2c5ae0b55fd9)
+![image](https://github.com/user-attachments/assets/17a3015f-2fc5-4940-a3aa-7dbecfe98f34)
 
 ## Manage Projects
 
@@ -179,13 +179,13 @@ Theres no projects in this domain, so ignore error messages. You should get a sc
 
 `microstack.openstack project list --domain mydomain`
 
-![1](https://github.com/user-attachments/assets/c9a0ba92-3c06-4a79-9c00-513eab0d9b20)
+![image](https://github.com/user-attachments/assets/b7f946ed-c697-4e3f-bd9a-43003b8f2c44)
 
 ### Via Dashboard
 
 Identity > Projects > Create Project
 
-![1](https://github.com/user-attachments/assets/b09dfafb-2ecb-4ad9-9781-610aa9839f4a)
+![image](https://github.com/user-attachments/assets/6af1eeba-c3b5-4746-9792-065032a123d3)
 
 ## Manage users and groups
 
@@ -197,13 +197,13 @@ Via CMD
 
 `microstack.openstack user list --domain mydomain`
 
-![image](https://github.com/user-attachments/assets/521ed1fb-5517-4b4d-8eb0-bc3c53bae6eb)
+![image](https://github.com/user-attachments/assets/fa7f505d-166d-4171-9586-b5a721550953)
 
 Via Dashboard
 
 Identity > Users > Create User 
 
-![image](https://github.com/user-attachments/assets/686853dc-619e-4068-b608-bee93611b09c)
+![image](https://github.com/user-attachments/assets/1d8ff939-8506-4444-8aa8-1010720e14e3)
 
 ### Groups
 
@@ -213,13 +213,13 @@ Via CMD
 
 `microstack.openstack group list --domain mydomain`
 
-![image](https://github.com/user-attachments/assets/ecc361cf-fa6d-4c47-a258-b9b6bb0e1963)
+![image](https://github.com/user-attachments/assets/c07eef76-0485-4f25-ae79-3ce147afc879)
 
 Via Dashboard
 
 Identity > Groups > Create Group
 
-![image](https://github.com/user-attachments/assets/b632b872-aa1f-4fff-a9fe-b37f5a77bc6d)
+![image](https://github.com/user-attachments/assets/e094a794-65f8-4845-9515-c0d9e2108079)
 
 ## Manage membership and assignments
 
@@ -233,16 +233,15 @@ Identity > Groups > Create Group
 
 Identity > Groups > Manage Members
 
-![image](https://github.com/user-attachments/assets/f83b8a69-4b04-49a9-b94c-ba561b4e8e50)
+![image](https://github.com/user-attachments/assets/6c045878-6223-4073-8858-6b4f150efd16)
 
 Then Add Users
 
-![image](https://github.com/user-attachments/assets/95bd95f5-889a-422e-96b1-c29de7d6f0cf)
-
+![image](https://github.com/user-attachments/assets/fb759d12-7b26-4bba-b99b-65f7a7aac399)
 
 Identity > Projects > Manage Members
 
-![image](https://github.com/user-attachments/assets/157dafe4-455a-4a04-8340-930b29d11295)
+![image](https://github.com/user-attachments/assets/54fb9149-c713-4bc0-af13-c92ceb5b9742)
 
 ## Finish setup of admin user
 
@@ -251,7 +250,7 @@ Identity > Projects > Manage Members
 
 You should have access to projects
 
-![image](https://github.com/user-attachments/assets/0640e656-1fbf-4762-bb2e-2f5a4328e954)
+![image](https://github.com/user-attachments/assets/bcfae291-fab1-462c-95d4-ae1d053b0dc0)
 
 # Tutorial 7
 
@@ -260,6 +259,8 @@ You should have access to projects
 - Domain: mydomain
 - Username: myuser
 - Password: mypass
+
+![image](https://github.com/user-attachments/assets/2dc040a1-3a66-461c-84a2-13aeff1fd2b3)
 
 ## Manage Global Resources
 
@@ -281,7 +282,7 @@ You should have access to projects
 
  Project > Compute > Key Pairs > Create Key Pair
 
-![image](https://github.com/user-attachments/assets/dfe1ab81-ece3-4608-b47e-dc809dc8cfbc)
+![image](https://github.com/user-attachments/assets/2bda981f-7a91-4041-b5f9-c5da78b2abea)
 
 # Tutorial 8
 
@@ -289,7 +290,8 @@ You should have access to projects
 
 Project > Network > Network Topology
 
-![image](https://github.com/user-attachments/assets/f8087bdf-2577-45dd-a1f2-d9a66f3d694d)
+![image](https://github.com/user-attachments/assets/dea728b9-db15-4d86-9d9f-9e832cf0a05b)
+
 
 ## Manage Networks
 
@@ -299,40 +301,43 @@ Project > Network > Network Topology
 
 `microstack.openstack network list`
 
-![image](https://github.com/user-attachments/assets/2e8a35e2-30e7-4e86-b1fb-18078ba8fabc)
+![image](https://github.com/user-attachments/assets/2d188c6b-9818-4f76-a97c-47cdcd2e09e5)
 
-'microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet
+
+'microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`
 
 `microstack.openstack subnet list`
 
-![image](https://github.com/user-attachments/assets/053e99c4-f619-4788-a13d-8e53f12171e4)
+![image](https://github.com/user-attachments/assets/db95f88a-f92c-44bd-9ab9-fd235389b0d8)
+
 
 ### Via Dashboard
 
 Project > Network > Networks > Create Network
 
-![image](https://github.com/user-attachments/assets/989f9238-ebf3-47c7-b4dd-034714e3b7c0)
+![image](https://github.com/user-attachments/assets/c9f323cb-12d1-41e0-bf1f-3745712ac7e8)
+
 
 ## Routers
 
 ### Via CMD
 
-`microstack.openstack router create myrouter`
+`microstack.openstack router create myrouter` (in this instance its router2 given that there are errors with naming it myrouter)
 
 `microstack.openstack router list`
 
-![image](https://github.com/user-attachments/assets/f1245333-8306-491d-979b-834c6c23bd68)
+![image](https://github.com/user-attachments/assets/3c494fb9-fee9-4447-8c27-9d3fd98bb917)
 
-`microstack.openstack router set --external-gateway external-network myrouter`
+`microstack.openstack router set --external-gateway external router2`
 
-`microstack.openstack router add subnet myrouter mysubnet`
+`microstack.openstack router add subnet router2 mysubnet`
 
 
 ### Via Dashboard
 
 Project > Network > Routers > Create Router
 
-![image](https://github.com/user-attachments/assets/88ad4259-a6c7-4aba-96fa-988751258d61)
+![image](https://github.com/user-attachments/assets/504705d3-8793-4061-b902-a5b6f57efa38)
 
 
 ## Floating IPs
@@ -340,7 +345,6 @@ Project > Network > Routers > Create Router
 `microstack.openstack floating ip create external-network`
 `microstack.openstack floating ip list`
 
-![image](https://github.com/user-attachments/assets/54b4c093-41df-4195-85dd-898e531f55b4)
 
 ## Security groups
 
@@ -348,13 +352,11 @@ Project > Network > Routers > Create Router
 
 `microstack.openstack security group list`
 
-![image](https://github.com/user-attachments/assets/96226f87-9034-4252-bfb1-33f312f7e26d)
 
 `microstack.openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup`
 
 `microstack.openstack security group rule list mysecuritygroup`
 
-![image](https://github.com/user-attachments/assets/b6395f9b-8150-4685-824b-971c5b50b5ad)
 
 # Tutorial 9
 
@@ -370,4 +372,55 @@ To access the correct dashboard:
 
 ### Via CMD
 
-`microstack.openstack server create --flavor myflavor --image ubuntu --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance
+`microstack.openstack server create --flavor myflavor --image ubuntu-focal --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance`
+
+![image](https://github.com/user-attachments/assets/d01c44d1-ed4e-437c-9e24-6c5a28eab182)
+
+`microstack.openstack server list`
+
+![image](https://github.com/user-attachments/assets/3f8a3d67-5510-448b-952b-4b9fdaf1a45a)
+
+### Via Dashboard
+
+Project > Compute > Instances > Launch Instance
+
+![image](https://github.com/user-attachments/assets/97aa1e04-bf24-4848-b561-4ee3bfbe4ea1)
+
+## Floating IP associate
+
+### Via CMD
+`IP=$(microstack.openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+
+`microstack.openstack server add floating ip myinstance-1 $IP`
+
+### Via Dashboard
+
+ Project > Compute > nstances > Actions > Associate Floating IP
+
+![image](https://github.com/user-attachments/assets/50bcdf3a-d04c-4b79-a288-6f3fb07bc909)
+
+## Security Group
+
+
+### Via CMD
+
+`microstack.openstack server add security group myinstance-1 mysecuritygroup`
+
+### Via Dashboard
+
+Project > Compute > Instances > Actions > Edit Security Groups
+
+![image](https://github.com/user-attachments/assets/7c71b1ed-4af1-4ebb-8958-1275fe3437bc)
+
+
+## Delete Instances
+
+### Via CMD
+
+`microstack.openstack server delete myinstance-2`
+
+Project > Compute > Instances > Actions > Delete Instance
+
+![image](https://github.com/user-attachments/assets/95dbb6da-a18c-4579-a109-7b1e52d89185)
+
+
