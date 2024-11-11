@@ -138,22 +138,22 @@ Admin > Compute > Flavors > Create Flavor
 
 Run the following commands
 
-`microstack.openstack domain create --description "NewDomain" newdomain`
+`microstack.openstack domain create --description "mydomain" mydomain`
 
 `microstack.openstack domain list`
 
 ![1](https://github.com/user-attachments/assets/2454e86c-9ef9-4770-b9f5-0efe5cc19299)
 
-`microstack.openstack user create --domain newdomain --password admin admin`
+`microstack.openstack user create --domain mydomain --password admin admin`
 
-`microstack.openstack role add --domain newdomain --user-domain newdomain --user admin admin`
+`microstack.openstack role add --domain mydomain --user-domain mydomain --user admin admin`
 
 ![Screenshot 2024-11-06 115313](https://github.com/user-attachments/assets/fdcdae94-feff-4cf6-a5c7-11cbe9e83f68)
 
 ### Log in to new domain
 
 Log out > Enter credentials
-- Domain: newdomain
+- Domain: mydomain
 - Username: admin
 - Password: admin
 
@@ -163,7 +163,7 @@ Theres no projects in this domain, so ignore error messages. You should get a sc
 
 ## Manage Roles
 
-`microstack.openstack role create newmember`
+`microstack.openstack role create mymember`
 
 `microstack.openstack role list`
 
@@ -173,9 +173,9 @@ Theres no projects in this domain, so ignore error messages. You should get a sc
 
 ### Via CMD
 
-`microstack.openstack project create --domain newdomain newproject`
+`microstack.openstack project create --domain mydomain myproject`
 
-`microstack.openstack project list --domain newdomain`
+`microstack.openstack project list --domain mydomain`
 
 ![1](https://github.com/user-attachments/assets/c9a0ba92-3c06-4a79-9c00-513eab0d9b20)
 
@@ -191,9 +191,9 @@ Identity > Projects > Create Project
 
 Via CMD
 
-`microstack.openstack user create --domain newdomain --password newpass newuser` (DONT USE newpass for a REAL USER)
+`microstack.openstack user create --domain mydomain --password mypass myuser` (DONT USE mypass for a REAL USER)
 
-`microstack.openstack user list --domain newdomain`
+`microstack.openstack user list --domain mydomain`
 
 ![image](https://github.com/user-attachments/assets/521ed1fb-5517-4b4d-8eb0-bc3c53bae6eb)
 
@@ -207,9 +207,9 @@ Identity > Users > Create User
 
 Via CMD
 
-`microstack.openstack group create --domain newdomain newgroup`
+`microstack.openstack group create --domain mydomain mygroup`
 
-`microstack.openstack group list --domain newdomain`
+`microstack.openstack group list --domain mydomain`
 
 ![image](https://github.com/user-attachments/assets/ecc361cf-fa6d-4c47-a258-b9b6bb0e1963)
 
@@ -223,9 +223,9 @@ Identity > Groups > Create Group
 
 ### Via CMD
 
-`microstack.openstack group add user --group-domain newdomain --user-domain newdomain newgroup newuser`
+`microstack.openstack group add user --group-domain mydomain --user-domain mydomain mygroup myuser`
 
-`microstack.openstack role add --project newproject --project-domain newdomain --group newgroup --group-domain newdomain newmember`
+`microstack.openstack role add --project myproject --project-domain mydomain --group mygroup --group-domain mydomain mymember`
 
 ### Via dashboard
 
@@ -244,8 +244,8 @@ Identity > Projects > Manage Members
 
 ## Finish setup of admin user
 
-`microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain newdomain newmember`
-`microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain newdomain admin`
+`microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain mymember`
+`microstack.openstack role add --project myproject--project-domain mydomain --user admin --user-domain mydomain admin`
 
 You should have access to projects
 
@@ -253,11 +253,11 @@ You should have access to projects
 
 # Tutorial 7
 
-## Switch to newuser
+## Switch to new user
 
-- Domain: newdomain
-- Username: newuser
-- Password: newpass
+- Domain: mydomain
+- Username: myuser
+- Password: mypass
 
 ## Manage Global Resources
 
@@ -269,7 +269,7 @@ You should have access to projects
 
 ### Via CMD
 
-`microstack.openstack keypair create --private-key ./newkeypair.pem newkeypair`
+`microstack.openstack keypair create --private-key ./newkeypair.pem mykeypair`
 
 `microstack.openstack keypair list`
 
@@ -293,13 +293,13 @@ Project > Network > Network Topology
 
 ### Via CMD
 
-`microstack.openstack network create newnetwork`
+`microstack.openstack network create mynetwork`
 
 `microstack.openstack network list`
 
 ![image](https://github.com/user-attachments/assets/2e8a35e2-30e7-4e86-b1fb-18078ba8fabc)
 
-'microstack.openstack subnet create --network newnetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 newsubnet
+'microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet
 
 `microstack.openstack subnet list`
 
@@ -323,7 +323,7 @@ Project > Network > Networks > Create Network
 
 `microstack.openstack router set --external-gateway external-network myrouter`
 
-`microstack.openstack router add subnet myrouter newsubnet`
+`microstack.openstack router add subnet myrouter mysubnet`
 
 
 ### Via Dashboard
@@ -354,3 +354,18 @@ Project > Network > Routers > Create Router
 
 ![image](https://github.com/user-attachments/assets/b6395f9b-8150-4685-824b-971c5b50b5ad)
 
+# Tutorial 9
+
+## Creds
+
+To access the correct dashboard:
+
+1. Domain - Type mydomain
+2. User Name - Type myuser
+3. Password - Type mypass
+
+## Launch Instancesa
+
+### Via CMD
+
+`microstack.openstack server create --flavor myflavor --image ubuntu --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance
