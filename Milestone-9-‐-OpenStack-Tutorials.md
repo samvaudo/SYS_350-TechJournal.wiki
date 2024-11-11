@@ -142,7 +142,9 @@ Run the following commands
 
 `microstack.openstack domain list`
 
-![1](https://github.com/user-attachments/assets/2454e86c-9ef9-4770-b9f5-0efe5cc19299)
+![image](https://github.com/user-attachments/assets/71f1c5da-4b8a-4721-b151-9216fa3ca0d0)
+
+![image](https://github.com/user-attachments/assets/95952a21-61ad-4bd4-a369-a409307b81c8)
 
 `microstack.openstack user create --domain mydomain --password admin admin`
 
