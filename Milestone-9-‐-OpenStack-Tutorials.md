@@ -4,7 +4,7 @@ Based on [https://ubuntu.com/openstack/tutorials](https://ubuntu.com/openstack/t
 
 ## List OpenStack Services
 
-` microstack.openstack catalog list`
+`microstack.openstack catalog list`
 
 ![Screenshot 2024-11-06 090935](https://github.com/user-attachments/assets/c7ae9f44-cbf3-4101-888b-c6258e96e0df)
 
@@ -120,7 +120,7 @@ Admin > Compute > Images > Create Image
 
 Then view flavors
 
-`microstack.openstack flavor list'
+`microstack.openstack flavor list`
 
 ![ss2](https://github.com/user-attachments/assets/5c835509-79e0-4f37-ab00-3356c743f219)
 
@@ -246,6 +246,7 @@ Identity > Projects > Manage Members
 ## Finish setup of admin user
 
 `microstack.openstack role add --project myproject --project-domain mydomain --user admin --user-domain mydomain mymember`
+
 `microstack.openstack role add --project myproject--project-domain mydomain --user admin --user-domain mydomain admin`
 
 You should have access to projects
@@ -304,7 +305,7 @@ Project > Network > Network Topology
 ![image](https://github.com/user-attachments/assets/2d188c6b-9818-4f76-a97c-47cdcd2e09e5)
 
 
-'microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`
+`microstack.openstack subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet`
 
 `microstack.openstack subnet list`
 
@@ -368,7 +369,7 @@ To access the correct dashboard:
 2. User Name - Type myuser
 3. Password - Type mypass
 
-## Launch Instancesa
+## Launch Instances
 
 ### Via CMD
 
