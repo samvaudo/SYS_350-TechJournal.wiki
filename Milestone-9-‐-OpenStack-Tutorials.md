@@ -1,3 +1,7 @@
+Video Coverage 
+
+
+
 Based on [https://ubuntu.com/openstack/tutorials](https://ubuntu.com/openstack/tutorials)
 
 # Tutorial 3: Services 
