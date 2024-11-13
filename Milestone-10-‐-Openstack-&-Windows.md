@@ -95,11 +95,17 @@ Import the image with the following:
 
 `microstack.openstack image create --disk-format raw --min-disk 0 --min-ram 0 --file ~/Desktop/win2k19.qcow2 --public winsrv2019`
 
+![image](https://github.com/user-attachments/assets/684cb484-5fa9-4f47-83e8-a2ac5ad8f0ac)
+
 Create a new flavor
 
 `microstack.openstack --insecure flavor create --ram 4096 --disk 30 --vcpus 2 mediumbigsys350`
 
-Launch a new Instance
+![image](https://github.com/user-attachments/assets/031b1cca-db2c-4163-9e3e-640e15258daa)
+
+Launch a new Instance 
+
+**STOPPED HERE**
 
 `microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-server19instance`
 
