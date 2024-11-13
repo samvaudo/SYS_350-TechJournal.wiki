@@ -89,9 +89,11 @@ Create the following for the networks:
 
 Copy the image from `/var/lib/libvirt/images' to Desktop (Change ownership after, since Openstack needs to access it)
 
+![image](https://github.com/user-attachments/assets/8c3214d3-24a4-46e5-9dfd-904158d12a87)
+
 Import the image with the following:
 
-`microstack.openstack image create --disk-format raw --min-disk 0 --min-ram 0 --file ~/Desktop/win2019.img --public winsrv2019`
+`microstack.openstack image create --disk-format raw --min-disk 0 --min-ram 0 --file ~/Desktop/win2k19.qcow2 --public winsrv2019`
 
 Create a new flavor
 
