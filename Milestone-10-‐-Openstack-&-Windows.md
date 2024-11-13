@@ -1,19 +1,12 @@
-# Milestone 1:
 
-![image](https://github.com/user-attachments/assets/c4ac5a52-196c-4175-94c5-dc2d7ef66768)
-
-# Milestone 2:
-
-
-# Milestone 3:
-
-# Milestone 4:
-
-# Milestone 5:
 
 ## To install Windows Server 19 image on virt-manager:
 
 `sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager`
+
+# Milestone 1:
+
+![image](https://github.com/user-attachments/assets/c4ac5a52-196c-4175-94c5-dc2d7ef66768)
 
 `sudo virt-manager`
 
@@ -100,3 +93,8 @@ Restart UI
 On the snapshot, a "Retrieve Password" Option should appear
 
 
+# Milestone 2:
+
+# Milestone 3:
+
+# Milestone 4:
