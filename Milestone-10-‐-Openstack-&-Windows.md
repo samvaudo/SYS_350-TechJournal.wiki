@@ -105,7 +105,7 @@ Create a new flavor
 
 Launch a new Instance 
 
-**STOPPED HERE**
+# **STOPPED HERE**
 
 `microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-server19instance`
 
