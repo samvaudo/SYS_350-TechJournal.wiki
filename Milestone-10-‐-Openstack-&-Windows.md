@@ -1,5 +1,3 @@
-
-
 ## To install Windows Server 19 image on virt-manager:
 
 `sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager`
@@ -28,6 +26,8 @@ Then `sconfig` and change the following:
 - OS update (Best practice)
 - Update > Manual
 
+![image](https://github.com/user-attachments/assets/b7e42a7c-4b3e-4a98-b2be-76f86112846f)
+
 Start Powershell and Run the following
 
 - `Enable-NetFirewallRule -name RemoteDesktop-UserMode-In-TCP`
@@ -35,15 +35,26 @@ Start Powershell and Run the following
     - `Allow remote connections to this computer` then OK
 - `Set-ExecutionPolicy Unrestricted`
 
+![image](https://github.com/user-attachments/assets/2dcdf3cc-3212-40db-803a-1977fa7289ec)
+
 Install Drivers
 
 Go to your CDROM > `virtio-win-gt-x64` (All default install routine)
 
+![image](https://github.com/user-attachments/assets/695febda-41e1-44fc-9918-4f2507037c43)
+
 Install `virtio-win-guest-tools` as well
+
+![image](https://github.com/user-attachments/assets/a51dac90-eb37-40ea-8470-d572d5684076)
+
 
 Install chrome (Yes IE is dead)
 
 Download and Install CloudBase Init: ([Link](https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi))
+
+![image](https://github.com/user-attachments/assets/9199664b-45af-4722-a62e-c14775f5e0dd)
+
+When the installation is finished, select both run Sysprep and Shutdown when Sysprep terminates
 
 Image is Ready!
 
@@ -51,12 +62,30 @@ Image is Ready!
 
 Create a new Openstack Network 
 
+![image](https://github.com/user-attachments/assets/45967529-2553-4776-bb3e-30985e1f5bf4)
+
 Create the following for the networks:
 
 - A subnet attached to that Network (I used 10.20.30.0/24 with gateway of 10.20.30.1, DHCP for default range)
+![image](https://github.com/user-attachments/assets/b2164ccc-864b-4ffb-9047-b9afa4feb11c)
+
+- Interface
+
+![image](https://github.com/user-attachments/assets/ad64e752-42c7-40e5-87b3-5234117a0e61)
+
 - New keypair
+
+![image](https://github.com/user-attachments/assets/c13793a9-cda0-4378-b913-7c84cae511da)
+
 - Security Group
-- Floating IPs
+
+![image](https://github.com/user-attachments/assets/e7ea5621-5887-4776-8df6-a16c808cfb11)
+
+![image](https://github.com/user-attachments/assets/3fcf3776-c333-4f3c-933f-c0300b292f1c)
+
+- Floating IPs (`microstack.openstack --insecure floating ip create external`)
+
+![image](https://github.com/user-attachments/assets/248154d5-919b-42de-b5f1-9f7b0746073f)
 
 Copy the image from `/var/lib/libvirt/images' to Desktop (Change ownership after, since Openstack needs to access it)
 
