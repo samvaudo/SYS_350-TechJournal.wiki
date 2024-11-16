@@ -117,6 +117,8 @@ Associate floating IP
 
 `microstack.openstack --insecure server add floating ip sys350-server19instance <my-floating-ip>`
 
+After that, go to GUI and check that the instances isn't in the state "spawning"
+
 ## Admin Pass Retrieval
 
 `sudo vim /var/snap/microstack/common/etc/horizon/local_settings.d/_05_snap_tweaks.py`
