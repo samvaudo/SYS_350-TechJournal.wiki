@@ -107,6 +107,8 @@ Launch a new Instance
 
 `microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-server19instance`
 
+![image](https://github.com/user-attachments/assets/2e441d7b-aa06-406b-b1f3-c6d16962a87c)
+
 Add instance to group
 
 `microstack.openstack --insecure server add security group sys350-server19instance sys350securitygroup`
