@@ -121,7 +121,7 @@ After that, go to GUI and check that the instances isn't in the state "spawning"
 
 ## Admin Pass Retrieval
 
-`sudo vim /var/snap/microstack/common/etc/horizon/local_settings.d/_05_snap_tweaks.py`
+`sudo vi /var/snap/microstack/common/etc/horizon/local_settings.d/_05_snap_tweaks.py`
 
 Add `OPENSTACK_ENABLE_PASSWORD_RETRIEVE = True` to the end
 
@@ -131,9 +131,15 @@ Restart UI
 
 On the snapshot, a "Retrieve Password" Option should appear
 
+![image](https://github.com/user-attachments/assets/86da6870-1f11-447a-898b-01a096a21f30)
 
 # Milestone 2:
 
+
+
 # Milestone 3:
 
+
+
 # Milestone 4:
+
