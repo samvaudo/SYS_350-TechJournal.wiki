@@ -135,7 +135,7 @@ On the snapshot, a "Retrieve Password" Option should appear
 
 # Milestone 2:
 
-
+![image](https://github.com/user-attachments/assets/ed4d5083-bdd0-461f-a882-cc9af6e2cc2a)
 
 # Milestone 3:
 
