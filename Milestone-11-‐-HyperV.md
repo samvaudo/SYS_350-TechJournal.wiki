@@ -1,5 +1,7 @@
 # Deliverable 1:
 
+![image](https://github.com/user-attachments/assets/c9e7c44f-5828-4fcb-9997-16da62d6e2a7)
+
 # Deliverable 2:
 
 # Deliverable 3:
@@ -17,8 +19,6 @@
 Once installed
 - Check IP config in windows
 - DNS is 192.168.4.4 / .4.5
-
-
 
 ## Install & Config HyperV
 
@@ -53,6 +53,32 @@ _See Deliverable 1 for screenshot_
     - Windows Start menu with "Windows Admin Center"
     - via URL of https://localhost:6516/
 
+## Config WAC
 
+- Open Interface
+- Go to Settings > Extensions > Virtual Machines and Switches > Install
+
+_See Deliverable 2 for screenshot_
+
+## Create VM 1
+
+- Create A pfsenseVM
+- 2 Interfaces
+    - One on WAN
+    - One on Internal Network
+- Disable Secure Boot
+
+## Create VM 2
+
+- Windows 11 VM from [https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
+- Requirements to install:
+    - Gen 2 VM
+    - 2 vCPU
+    - Disable Secure Boot
+    - Enable TPM
+    - 4g RAM
+    - Configure with 1 interface on the Internal Network
+
+_See Deliverable 3 for screenshot_
 
 
