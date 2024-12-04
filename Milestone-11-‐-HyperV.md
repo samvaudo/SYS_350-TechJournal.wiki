@@ -4,6 +4,8 @@
 
 # Deliverable 2:
 
+![image](https://github.com/user-attachments/assets/1600eee6-d8ef-4cf3-91ee-309e016387f5)
+
 # Deliverable 3:
 
 # Deliverable 4:
@@ -51,7 +53,7 @@ _See Deliverable 1 for screenshot_
 - Install WAC from the following address [https://aka.ms/WACDownload](https://aka.ms/WACDownload)
 - Navigate to WAC from either:
     - Windows Start menu with "Windows Admin Center"
-    - via URL of https://localhost:6516/
+    - via URL of https://localhost:443/
 
 ## Config WAC
 
