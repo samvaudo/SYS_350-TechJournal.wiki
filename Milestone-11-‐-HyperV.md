@@ -8,6 +8,8 @@
 
 # Deliverable 3:
 
+![image](https://github.com/user-attachments/assets/246aa0aa-c2be-4f15-92a7-6c82833d407a)
+
 # Deliverable 4:
 
 ## Install Windows Server 2019
@@ -69,6 +71,10 @@ _See Deliverable 2 for screenshot_
     - One on WAN
     - One on Internal Network
 - Disable Secure Boot
+
+for pfSense: 
+
+- Make sure that WAN has a default gateway! This tripped me up for a while.
 
 ## Create VM 2
 
