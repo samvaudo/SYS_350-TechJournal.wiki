@@ -14,4 +14,4 @@ Welcome to the SYS_350-TechJournal wiki!
 - [Milestone 12 - HyperV - Linked Clones and Automation](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-12-%E2%80%90-HyperV-%E2%80%90-Linked-Clones-and-Automation)
 
 
-- Powered Down Milestone
+- [Supermicro Decommission](https://github.com/samvaudo/SYS_350-TechJournal/wiki/SYS350-%E2%80%90-Supermicro-Decommission)
