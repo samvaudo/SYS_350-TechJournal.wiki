@@ -12,3 +12,6 @@ Welcome to the SYS_350-TechJournal wiki!
 - [Milestone 10 - Openstack & Windows](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-10-%E2%80%90-Openstack-&-Windows)
 - [Milestone 11 - HyperV](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-11-%E2%80%90-HyperV)
 - [Milestone 12 - HyperV - Linked Clones and Automation](https://github.com/samvaudo/SYS_350-TechJournal/wiki/Milestone-12-%E2%80%90-HyperV-%E2%80%90-Linked-Clones-and-Automation)
+
+
+- Powered Down Milestone
